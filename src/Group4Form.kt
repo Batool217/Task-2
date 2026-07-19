@@ -4,6 +4,6 @@ fun main ()
     println("Member 1: Abdulrahman")
     println("Member 2:SEBA")
     println("Member 3:Rahaf")
-    println("Member 4:")
+    println("Member 4:Lina")
 
 }
